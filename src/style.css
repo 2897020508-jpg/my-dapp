@@ -1,0 +1,27 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 60px;
+}
+
+h1 {
+  color: #4a90d9;
+}
+
+button {
+  font-size: 16px;
+  padding: 8px 16px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#count {
+  color: #e74c3c;
+  font-size: 22px;
+}
+
+#address {
+  color: #888;
+  font-size: 13px;
+  word-break: break-all;
+}
